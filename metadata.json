@@ -1,0 +1,6 @@
+{
+  "name": "Number Guess",
+  "description": "Guess the secret number between 1 and 100 within 60 seconds and 7 attempts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
